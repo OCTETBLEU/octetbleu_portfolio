@@ -1,0 +1,2 @@
+id,name,model_id,group_id/id,operation,domain
+access_octetbleu_paie_demo,Paie demo access,octetbleu.paie.demo,base.group_user,crud,
